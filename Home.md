@@ -3,8 +3,10 @@ https://console.35.195.211.188.xip.io
 <br>
 Email:
 admin@kyma.cx
+<br>
 Password:
 F1zbyRDRFahF
+<br>
 Certificate:
 -----BEGIN CERTIFICATE-----
 MIIE4jCCAs2gAwIBAgIJAIhobjlyU1U/MA0GCSqGSIb3DQEBCwUAMCAxHjAcBgNV
